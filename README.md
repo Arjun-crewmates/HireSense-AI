@@ -1,4 +1,7 @@
 # 🎯 HireSense AI
+## Live Demo
+
+Try HireSense AI here: [Launch Application](https://hiresense-ai-arjun.streamlit.app)
 ## Application Preview
 
 ![HireSense AI Dashboard](hiresense-home.png)
