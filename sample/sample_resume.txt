@@ -1,0 +1,21 @@
+Alex Morgan
+alex.morgan@example.com | +91 90000 00000 | New Delhi, India
+
+SUMMARY
+Aspiring data analyst with knowledge of Python, SQL, Excel and Power BI.
+Interested in transforming data into meaningful business insights.
+
+SKILLS
+Python, SQL, MySQL, Excel, Power BI, Pandas, NumPy, Matplotlib,
+DBMS, Git, GitHub, Data Cleaning, Data Visualization,
+Communication, Problem Solving
+
+PROJECTS
+Sales Dashboard - Created an interactive Power BI dashboard to analyze
+sales performance and visualize revenue by region.
+
+Student Database System - Designed a relational database schema
+and implemented SQL queries.
+
+EDUCATION
+B.Sc. Computer Science
