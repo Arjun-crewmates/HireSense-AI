@@ -1,4 +1,7 @@
 # 🎯 HireSense AI
+## Application Preview
+
+![HireSense AI Dashboard](hiresense-home.png)
 ### Intelligent Resume & Job Matching Platform
 
 HireSense AI is a Python-based resume analysis and job recommendation application that helps candidates understand how their skills align with available job profiles.
